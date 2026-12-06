@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Three sources of quality signals</title>
+  <desc>A navy circle labelled reader judgement in the centre is connected to three boxes. A cyan box on the left is labelled inside the credential with outcomes, assessment and criteria. An orange box on the right is labelled issuer practice with appeals policy, named roles and review. A lime box at the bottom is labelled independent parties with external review, accreditation and labels.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <line x1="260" y1="150" x2="340" y2="200" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="540" y1="150" x2="460" y2="200" stroke="#D8E2E9" stroke-width="2"/>
+  <line x1="400" y1="290" x2="400" y2="320" stroke="#D8E2E9" stroke-width="2"/>
+  <circle cx="400" cy="235" r="62" fill="#02375B"/>
+  <text x="400" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Reader</text>
+  <text x="400" y="250" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">judgement</text>
+  <rect x="60" y="60" width="240" height="110" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="180" y="95" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Inside the credential</text>
+  <text x="180" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Outcomes, assessment,</text>
+  <text x="180" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">criteria, level, dates</text>
+  <rect x="500" y="60" width="240" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="620" y="95" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Issuer practice</text>
+  <text x="620" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Named roles, appeals,</text>
+  <text x="620" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">review, openness</text>
+  <rect x="260" y="320" width="280" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="355" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Independent parties</text>
+  <text x="400" y="385" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">External review, accreditation, labels</text>
+</svg>

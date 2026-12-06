@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>The five VRITE pillars</title>
+  <desc>Five labelled columns in a row, each with a short example question. Value is in lime, Rigor in navy, Impact in cyan, Trustworthiness in orange and Experience in a light grey-blue. A bar below the columns reads: credential trust.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="30" y="50" width="140" height="280" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="100" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Value</text>
+  <text x="100" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Who needs</text>
+  <text x="100" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">this and for</text>
+  <text x="100" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">which decision?</text>
+  <rect x="180" y="50" width="140" height="280" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="250" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Rigor</text>
+  <text x="250" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Does the</text>
+  <text x="250" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">assessment fit</text>
+  <text x="250" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">the outcomes?</text>
+  <rect x="330" y="50" width="140" height="280" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Impact</text>
+  <text x="400" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What changes</text>
+  <text x="400" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">for earners</text>
+  <text x="400" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">after award?</text>
+  <rect x="480" y="50" width="140" height="280" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="550" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#02375B">Trustworthiness</text>
+  <text x="550" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">How are errors</text>
+  <text x="550" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">and data</text>
+  <text x="550" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">handled?</text>
+  <rect x="630" y="50" width="140" height="280" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="700" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Experience</text>
+  <text x="700" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Is it clear,</text>
+  <text x="700" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">fair and</text>
+  <text x="700" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">accessible?</text>
+  <rect x="30" y="350" width="740" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="400" y="382" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Credential trust</text>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Maturity ladder with five steps</title>
+  <desc>A staircase of five steps rising from left to right. Step 1 ad hoc, step 2 defined, step 3 managed, step 4 reviewed, step 5 recognised. Each step has a short label. The steps use navy, cyan, lime and orange fills, and all steps carry a text label.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="320" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="105" y="350" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">1 Ad hoc</text>
+  <text x="105" y="372" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">No written criteria</text>
+  <rect x="180" y="260" width="130" height="130" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="245" y="290" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">2 Defined</text>
+  <text x="245" y="312" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Criteria written</text>
+  <rect x="320" y="200" width="130" height="190" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="385" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">3 Managed</text>
+  <text x="385" y="252" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Roles, moderation</text>
+  <rect x="460" y="140" width="130" height="250" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="525" y="170" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">4 Reviewed</text>
+  <text x="525" y="192" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Regular and</text>
+  <text x="525" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">external review</text>
+  <rect x="600" y="80" width="150" height="310" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="675" y="110" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">5 Recognised</text>
+  <text x="675" y="132" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Accreditation or</text>
+  <text x="675" y="152" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">label, public</text>
+  <text x="675" y="172" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">evidence</text>
+  <text x="400" y="430" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Rate by evidence you can name. If you cannot show it, rate one step lower.</text>
+</svg>

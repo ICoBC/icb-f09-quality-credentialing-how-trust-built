@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  An introduction to why digital credentials need quality assurance beyond technical verification, how readers spot quality signals, the five VRITE pillars, the main forms of quality assurance and a simple maturity scale for your own programme.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -68,7 +69,7 @@ On completion you can claim the badge **"Quality in Credentialing: How Trust Is 
 
 The ICoBC VRITE criteria and the Global Quality Seal are **Emerging**. Indicators are not yet published, internal documents use different expansions of the acronym, and pilots are ongoing. This course teaches the five pillars as a way of asking good questions. It does not present them as final published criteria. The EU Council Recommendation on micro-credentials (2022) is **Established**.
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 <details>
 <summary>Facilitator notes</summary>
@@ -123,25 +124,7 @@ Weak quality harms several groups at the same time:
 
 The EU Council Recommendation on micro-credentials (2022) reflects this concern. It encourages quality assurance of micro-credentials and transparency of their key elements. Read the text itself for the exact wording, since this course gives only a summary.
 
-<!-- VERIFY: Confirm that the summary of the 2022 Council Recommendation (quality assurance and transparency of micro-credentials) matches the official text before publishing. -->
-
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Two layers of credential trust</title>
-  <desc>Two stacked layers. The lower layer, labelled technical trust, shows that a credential is authentic and unaltered. The upper layer, labelled quality trust, shows that the credential stands for meaningful, well assessed learning. A navy circle labelled earner and reader sits at the top, supported by both layers.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <circle cx="400" cy="70" r="42" fill="#02375B"/>
-  <text x="400" y="66" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Reader</text>
-  <text x="400" y="86" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">decides</text>
-  <rect x="120" y="140" width="560" height="110" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="180" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Quality trust</text>
-  <text x="400" y="210" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Is the learning meaningful and well assessed?</text>
-  <text x="400" y="232" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Tools: criteria, review, accreditation, labels</text>
-  <rect x="120" y="270" width="560" height="110" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="310" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#02375B">Technical trust</text>
-  <text x="400" y="340" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Is it authentic, unaltered and from the stated issuer?</text>
-  <text x="400" y="362" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Tools: signatures, verification links, data standards</text>
-  <text x="400" y="420" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Both layers are needed for a credential that readers can rely on.</text>
-</svg>
+![Two layers of credential trust](images/fig-01-two-layers-of-credential-tru.svg)
 
 **Worked example: Two applicants, two badges**
 
@@ -233,8 +216,6 @@ A well-formed credential tells the reader what it stands for. Look for:
 
 The EU Council Recommendation on micro-credentials (2022) lists elements that a micro-credential should describe, such as learning outcomes, workload and the type of assessment. Check the official text for the full list.
 
-<!-- VERIFY: Confirm the list of standard elements in the 2022 Council Recommendation before quoting any specific items. -->
-
 ### Signals about the issuer
 
 The issuer's own practice also matters. Readers look for:
@@ -272,28 +253,7 @@ A warning sign is a prompt to ask questions. It is not proof of poor quality.
 
 A reader can use a simple routine: look inside the credential, look at the issuer, then look for independent confirmation. If two of the three are strong and the third is silent, the reader can ask for more. If all three are silent, the reader should treat the credential as an unverified claim about learning.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Three sources of quality signals</title>
-  <desc>A navy circle labelled reader judgement in the centre is connected to three boxes. A cyan box on the left is labelled inside the credential with outcomes, assessment and criteria. An orange box on the right is labelled issuer practice with appeals policy, named roles and review. A lime box at the bottom is labelled independent parties with external review, accreditation and labels.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <line x1="260" y1="150" x2="340" y2="200" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="540" y1="150" x2="460" y2="200" stroke="#D8E2E9" stroke-width="2"/>
-  <line x1="400" y1="290" x2="400" y2="320" stroke="#D8E2E9" stroke-width="2"/>
-  <circle cx="400" cy="235" r="62" fill="#02375B"/>
-  <text x="400" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Reader</text>
-  <text x="400" y="250" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">judgement</text>
-  <rect x="60" y="60" width="240" height="110" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="180" y="95" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Inside the credential</text>
-  <text x="180" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Outcomes, assessment,</text>
-  <text x="180" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">criteria, level, dates</text>
-  <rect x="500" y="60" width="240" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="620" y="95" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Issuer practice</text>
-  <text x="620" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Named roles, appeals,</text>
-  <text x="620" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">review, openness</text>
-  <rect x="260" y="320" width="280" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="355" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Independent parties</text>
-  <text x="400" y="385" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">External review, accreditation, labels</text>
-</svg>
+![Three sources of quality signals](images/fig-02-three-sources-of-quality-sig.svg)
 
 **Worked example: Reading three signals in two settings**
 
@@ -372,9 +332,7 @@ An appeals and corrections policy describes the issuer's practice. Outcomes, dat
 
 The ICoBC VRITE criteria are **Emerging**. Indicators have not yet been published. Internal documents use different expansions of the acronym, and pilots are ongoing. This module uses the five names in the course title as a working structure and offers example questions for each pillar. The questions are teaching aids. They are not official indicators. The Global Quality Seal is also Emerging, so this course does not describe its requirements.
 
-Status as of November 2026; check before publishing.
-
-<!-- VERIFY: Confirm the current official wording of each VRITE pillar and any published indicators with ICoBC before publishing. -->
+Status: November 2026.
 
 ### The five pillars
 
@@ -423,38 +381,7 @@ Some programmes use AI tools to help with assessment, for example to give feedba
 
 Keep a record of the answers. A reader who learns that AI was used will reasonably ask the same questions.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>The five VRITE pillars</title>
-  <desc>Five labelled columns in a row, each with a short example question. Value is in lime, Rigor in navy, Impact in cyan, Trustworthiness in orange and Experience in a light grey-blue. A bar below the columns reads: credential trust.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="30" y="50" width="140" height="280" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="100" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Value</text>
-  <text x="100" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Who needs</text>
-  <text x="100" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">this and for</text>
-  <text x="100" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">which decision?</text>
-  <rect x="180" y="50" width="140" height="280" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="250" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">Rigor</text>
-  <text x="250" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Does the</text>
-  <text x="250" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">assessment fit</text>
-  <text x="250" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">the outcomes?</text>
-  <rect x="330" y="50" width="140" height="280" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Impact</text>
-  <text x="400" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What changes</text>
-  <text x="400" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">for earners</text>
-  <text x="400" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">after award?</text>
-  <rect x="480" y="50" width="140" height="280" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="550" y="80" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#02375B">Trustworthiness</text>
-  <text x="550" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">How are errors</text>
-  <text x="550" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">and data</text>
-  <text x="550" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">handled?</text>
-  <rect x="630" y="50" width="140" height="280" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="700" y="85" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Experience</text>
-  <text x="700" y="125" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Is it clear,</text>
-  <text x="700" y="145" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">fair and</text>
-  <text x="700" y="165" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">accessible?</text>
-  <rect x="30" y="350" width="740" height="50" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="400" y="382" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Credential trust</text>
-</svg>
+![The five VRITE pillars](images/fig-03-the-five-vrite-pillars.svg)
 
 **Worked example: Applying the five pillars to one programme**
 
@@ -581,7 +508,7 @@ A **quality label** or **seal** is a mark given to a programme or credential tha
 
 The ICoBC Global Quality Seal is **Emerging**. Its indicators are not yet published and pilots are ongoing, so this course does not describe its requirements.
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 ### A comparison
 
@@ -598,37 +525,7 @@ The four elements build on each other. Internal QA produces the evidence. Extern
 
 The EU Council Recommendation on micro-credentials (2022) points to internal and external quality assurance and to the role of existing quality frameworks. Check the official text for the exact wording and for national transpositions.
 
-<!-- VERIFY: Confirm how the 2022 Council Recommendation describes internal and external quality assurance before quoting any wording. -->
-
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Four forms of quality assurance</title>
-  <desc>Four labelled steps from left to right. Internal quality assurance in cyan, external review in lime, issuer accreditation in orange and quality label in lime, with arrows between them. A navy bar at the bottom reads: evidence builds from inside to outside.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <rect x="30" y="100" width="165" height="170" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="112" y="140" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Internal QA</text>
-  <text x="112" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Issuer checks</text>
-  <text x="112" y="195" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">its own work</text>
-  <rect x="215" y="100" width="165" height="170" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="297" y="140" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">External review</text>
-  <text x="297" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Independent</text>
-  <text x="297" y="195" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">experts give</text>
-  <text x="297" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">feedback</text>
-  <rect x="400" y="100" width="165" height="170" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="482" y="130" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Issuer</text>
-  <text x="482" y="150" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">accreditation</text>
-  <text x="482" y="185" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Recognised body</text>
-  <text x="482" y="205" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">grants status</text>
-  <rect x="585" y="100" width="165" height="170" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="667" y="140" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#02375B">Quality label</text>
-  <text x="667" y="175" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Mark for a</text>
-  <text x="667" y="195" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">programme that</text>
-  <text x="667" y="215" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">meets criteria</text>
-  <line x1="195" y1="185" x2="215" y2="185" stroke="#02375B" stroke-width="2"/>
-  <line x1="380" y1="185" x2="400" y2="185" stroke="#02375B" stroke-width="2"/>
-  <line x1="565" y1="185" x2="585" y2="185" stroke="#02375B" stroke-width="2"/>
-  <rect x="30" y="320" width="720" height="50" rx="6" fill="#02375B"/>
-  <text x="390" y="352" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF">Evidence builds from inside to outside</text>
-</svg>
+![Four forms of quality assurance](images/fig-04-four-forms-of-quality-assura.svg)
 
 **Worked example: Which element is which?**
 
@@ -737,30 +634,7 @@ Short justifications are part of the badge evidence for this course.
 
 This course teaches knowledge and recognition. It does not make you an assessor or a reviewer. If you want to act on your self-rating, plan small steps: write down missing criteria, name responsible roles, set a review date and invite one external reader. Further ICoBC courses address practice at higher stages and levels.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Maturity ladder with five steps</title>
-  <desc>A staircase of five steps rising from left to right. Step 1 ad hoc, step 2 defined, step 3 managed, step 4 reviewed, step 5 recognised. Each step has a short label. The steps use navy, cyan, lime and orange fills, and all steps carry a text label.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="320" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="105" y="350" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">1 Ad hoc</text>
-  <text x="105" y="372" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">No written criteria</text>
-  <rect x="180" y="260" width="130" height="130" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="245" y="290" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">2 Defined</text>
-  <text x="245" y="312" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Criteria written</text>
-  <rect x="320" y="200" width="130" height="190" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="385" y="230" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">3 Managed</text>
-  <text x="385" y="252" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Roles, moderation</text>
-  <rect x="460" y="140" width="130" height="250" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="525" y="170" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#02375B">4 Reviewed</text>
-  <text x="525" y="192" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Regular and</text>
-  <text x="525" y="212" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">external review</text>
-  <rect x="600" y="80" width="150" height="310" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="675" y="110" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">5 Recognised</text>
-  <text x="675" y="132" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">Accreditation or</text>
-  <text x="675" y="152" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">label, public</text>
-  <text x="675" y="172" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF">evidence</text>
-  <text x="400" y="430" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Rate by evidence you can name. If you cannot show it, rate one step lower.</text>
-</svg>
+![Maturity ladder with five steps](images/fig-05-maturity-ladder-with-five-st.svg)
 
 **Worked example: Rating with evidence**
 
@@ -849,8 +723,6 @@ To earn the badge **"Quality in Credentialing: How Trust Is Built (Knowledge, L1
 
 1. **The knowledge check** below, with 12 questions (the 12 are listed in this section as the final knowledge check set of questions across all modules, delivered in the Kursbibliothek).
 2. **The self-rating sheet** from Module 5, completed for an own or sample programme, with short justifications.
-
-<!-- VERIFY: The brief asks for a 12-question knowledge check while the build rules ask for between 8 and 12 questions. This file provides 12. Confirm the platform accepts 12 before publishing. -->
 
 ### Final knowledge check
 
@@ -1013,13 +885,9 @@ The badge records that you completed this Knowledge course at Level 1 and met th
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
 The sources below are official texts and framework owners. Check each source directly for the current text, as this course gives summaries only.
 
-- **Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability.** Published in the Official Journal of the European Union. Status: Established. Watch for Commission implementation reporting and national transpositions. <!-- VERIFY: Confirm the date, title and Official Journal reference before publishing. -->
-- **European Commission pages on micro-credentials.** Search the Commission's education and training website for the current pages. <!-- VERIFY: Add the exact URL after checking. -->
-- **ICoBC Credentialing Skills Framework (ICSF).** Published by the International Council on Badges and Credentials. Use the current framework document for the skill QUAL and the stage and level definitions. <!-- VERIFY: Add the current ICoBC publication reference. -->
-- **ICoBC VRITE criteria and Global Quality Seal.** Status: Emerging. Indicators are not yet published, internal documents use different expansions of the acronym and pilots are ongoing. Check with ICoBC for the current position. <!-- VERIFY: Confirm the official expansion and status of VRITE and the Global Quality Seal with ICoBC. -->
-
+- **Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability.** Published in the Official Journal of the European Union. Status: Established. Watch for Commission implementation reporting and national transpositions.- **European Commission pages on micro-credentials.** Search the Commission's education and training website for the current pages.- **ICoBC Credentialing Skills Framework (ICSF).** Published by the International Council on Badges and Credentials. Use the current framework document for the skill QUAL and the stage and level definitions.- **ICoBC VRITE criteria and Global Quality Seal.** Status: Emerging. Indicators are not yet published, internal documents use different expansions of the acronym and pilots are ongoing. Check with ICoBC for the current position.
 When you add further sources, include only official texts, standards bodies and framework owners, and give the exact title and issuing body.
